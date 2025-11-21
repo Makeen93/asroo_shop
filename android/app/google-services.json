@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "829797733452",
+    "project_id": "wilinxhub1993",
+    "storage_bucket": "wilinxhub1993.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829797733452:android:5f1868dd29ad5777c490e9",
+        "android_client_info": {
+          "package_name": "com.dbestech.jobhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2_H1ZWF7bwWZG3GajiV3jwjU6X1PzLr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829797733452:android:346e6b6aaf556010c490e9",
+        "android_client_info": {
+          "package_name": "com.example.asroo_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2_H1ZWF7bwWZG3GajiV3jwjU6X1PzLr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829797733452:android:060249218ecc336cc490e9",
+        "android_client_info": {
+          "package_name": "com.example.udemy_shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2_H1ZWF7bwWZG3GajiV3jwjU6X1PzLr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
